@@ -1,0 +1,8 @@
+[project]
+name = "jarvis-app"
+version = "1.0.0"
+dependencies = ["flet", "requests"]
+
+[tool.flet]
+org = "com.jarvis"
+product = "JARVIS"
